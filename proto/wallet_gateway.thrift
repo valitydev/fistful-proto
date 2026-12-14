@@ -38,11 +38,10 @@ struct WithdrawalParams {
     3: required DestinationID            destination_id
     4: required base.Cash                body
     5: optional ExternalID               external_id
-    6: optional withdrawal.Quote         quote
-    7: optional msgpack.Value            metadata
-    8: optional base.ContactInfo         contact_info
-    9: optional base.ClientInfo          client_info
-    10: optional base.ClientIdentity     client_identity
+    6: optional msgpack.Value            metadata
+    7: optional base.ContactInfo         contact_info
+    8: optional base.ClientInfo          client_info
+    9: optional base.ClientIdentity      client_identity
 }
 
 exception ExternalIDConflict {
