@@ -49,11 +49,6 @@ exception ExternalIDConflict {
     2: required ExternalID external_id
 }
 
-exception InconsistentQuoteBody {
-    1: required base.Cash quote_body
-    2: required base.Cash withdrawal_body
-}
-
 service WalletGateway {
 
     destination.DestinationState CreateDestination(
@@ -99,7 +94,6 @@ service WalletGateway {
             11: fistful.RealmsMismatch ex11
             12: fistful.ForbiddenWithdrawalMethod ex12
             13: ExternalIDConflict ex13
-            14: InconsistentQuoteBody ex14
         )
 
     withdrawal.WithdrawalState GetWithdrawal(
