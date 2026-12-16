@@ -10,6 +10,7 @@ include "fistful.thrift"
 include "msgpack.thrift"
 include "destination.thrift"
 include "withdrawal.thrift"
+include "context.thrift"
 
 typedef base.ID                   ID
 typedef fistful.PartyID           PartyID
@@ -28,7 +29,7 @@ struct DestinationParams {
     4: required CurrencySymbolicCode     currency
     5: required Resource                 resource
     6: optional ExternalID               external_id
-    7: optional msgpack.Value            metadata
+    7: optional context.ContextSet       metadata
     8: optional destination.AuthData     auth_data
 }
 
@@ -38,7 +39,7 @@ struct WithdrawalParams {
     3: required DestinationID            destination_id
     4: required base.Cash                body
     5: optional ExternalID               external_id
-    6: optional msgpack.Value            metadata
+    6: optional context.ContextSet       metadata
     7: optional base.ContactInfo         contact_info
     8: optional base.ClientInfo          client_info
     9: optional base.ClientIdentity      client_identity
