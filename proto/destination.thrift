@@ -132,6 +132,7 @@ struct TimestampedChange {
 union Change {
     1: Destination      created
     2: AccountChange    account
+    3: Resource         resource_changed
 }
 
 union AccountChange {
